@@ -1,0 +1,30 @@
+# LeetCode Solutions
+
+My solutions to [LeetCode](https://leetcode.com/) problems, written in C++.
+
+**LeetCode profile:** [Windstorm](https://leetcode.com/u/WindStorrn/)
+
+## About This Repository
+
+- Practicing algorithms and data structures
+- Keeping my solutions so I can revisit and review them
+- Tracking my progress
+
+## Structure
+
+Each problem has its own folder with the solution. Accepted submissions are uploaded automatically using [LeetHub 3.0](https://github.com/raphaelheinz/LeetHub-3.0).
+
+## Focus Topics
+
+- [ ] Arrays and Strings
+- [ ] Hash Tables
+- [ ] Two Pointers and Sliding Window
+- [ ] Binary Search
+- [ ] Trees and Graphs
+- [ ] Dynamic Programming
+
+## My Approach
+
+1. **Solve it myself.** I work through every problem on my own and take as much time as it needs.
+2. **Look for the best solution.** A working solution is only the start: I then improve time and space complexity.
+3. **See it through.** If a problem resists, I come back to it and try new ideas until I figure it out.
