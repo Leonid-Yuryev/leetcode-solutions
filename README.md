@@ -28,3 +28,23 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 1. **Solve it myself.** I work through every problem on my own and take as much time as it needs.
 2. **Look for the best solution.** A working solution is only the start: I then improve time and space complexity.
 3. **See it through.** If a problem resists, I come back to it and try new ideas until I figure it out.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+<!---LeetCode Topics End-->
