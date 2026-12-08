@@ -43,6 +43,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0841-keys-and-rooms](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -69,6 +70,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | ------- | ------- |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0841-keys-and-rooms](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +84,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0841-keys-and-rooms](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
 | ------- | ------- |
