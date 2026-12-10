@@ -67,11 +67,13 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
@@ -102,10 +104,12 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
@@ -135,4 +139,8 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
