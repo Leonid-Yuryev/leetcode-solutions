@@ -66,6 +66,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -103,6 +104,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
