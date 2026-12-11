@@ -9,7 +9,6 @@ public:
                 min_num = 1;
                 max_num = 1;
             }
-                
 
             int old_min = min_num;
             int old_max = max_num;
