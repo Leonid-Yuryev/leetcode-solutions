@@ -124,14 +124,17 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
+| [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
+| [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
+| [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -148,4 +151,8 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 <!---LeetCode Topics End-->
