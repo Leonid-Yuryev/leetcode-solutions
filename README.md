@@ -65,6 +65,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0221-maximal-square](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0221-maximal-square/) | Medium |
@@ -180,5 +181,6 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0494-target-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0494-target-sum/) | Medium |
 <!---LeetCode Topics End-->
