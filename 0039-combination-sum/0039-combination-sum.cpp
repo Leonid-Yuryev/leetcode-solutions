@@ -15,9 +15,6 @@ public:
 
 private:
     void backtrack(vector<vector<int>>& combinations, vector<int>& current, vector<int>& candidates, int remaining, int startIndex) {
-        if (remaining < 0)
-            return;
-
         if (remaining == 0) {
             combinations.push_back(current);
             return;
