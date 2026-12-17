@@ -68,6 +68,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0039-combination-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0221-maximal-square](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0221-maximal-square/) | Medium |
@@ -186,9 +187,11 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0039-combination-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0494-target-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0494-target-sum/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 <!---LeetCode Topics End-->
