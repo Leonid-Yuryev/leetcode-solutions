@@ -70,6 +70,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0046-permutations](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0128-longest-consecutive-sequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0221-maximal-square](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0221-maximal-square/) | Medium |
@@ -88,6 +89,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 ## Matrix
@@ -134,6 +136,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
+| [0128-longest-consecutive-sequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
