@@ -2,6 +2,7 @@ class Solution {
 public:
     int numJewelsInStones(string jewels, string stones) {
         unordered_set<char> jewelsSet;
+        
         for (char jewel : jewels)
             jewelsSet.insert(jewel);
 
