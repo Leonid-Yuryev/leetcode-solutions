@@ -65,6 +65,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0078-subsets/) | Medium |
@@ -92,6 +93,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0221-maximal-square](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0221-maximal-square/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 ## Graph Theory
@@ -131,6 +133,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
