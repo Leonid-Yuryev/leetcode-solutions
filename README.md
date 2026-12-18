@@ -134,12 +134,14 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0771-jewels-and-stones](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0771-jewels-and-stones](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
