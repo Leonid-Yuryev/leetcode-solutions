@@ -4,22 +4,38 @@ public:
         if (s.size() < 10)
             return {};
 
-        vector<string> sequences;
+        int state[1 << 20] = {};
 
-        unordered_set<string> seen;
-        unordered_set<string> repeated;
-
-        for (int i = 0; i < s.size() - 9; ++i) {
-            string line = s.substr(i, 10);
-
-            if (seen.contains(line) && !repeated.contains(line)) {
-                sequences.push_back(line);
-                repeated.insert(line);
+        auto getCode = [](char c) {
+            switch (c) {
+                case 'A': return 0;
+                case 'C': return 1;
+                case 'G': return 2;
+                default:  return 3;
             }
-               
-            seen.insert(line);
+        };
+
+        vector<string> result;
+
+        int code = 0;
+
+        for (int i = 0; i < 10; ++i)
+            code = (code << 2) | getCode(s[i]);
+
+        state[code] = 1;
+
+        for (int i = 10; i < s.size(); ++i) {
+            code = ((code << 2) & ((1 << 20) - 1)) | getCode(s[i]);
+
+            if (state[code] == 1) {
+                result.push_back(s.substr(i - 9, 10));
+                state[code] = 2;
+            }
+            else if (state[code] == 0) {
+                state[code] = 1;
+            }
         }
 
-        return sequences;
+        return result;
     }
 };
