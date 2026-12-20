@@ -76,6 +76,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0221-maximal-square](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0221-maximal-square/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0494-target-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0494-target-sum/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
@@ -140,6 +141,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0771-jewels-and-stones](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
 ## String
@@ -175,6 +177,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -225,4 +228,12 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+## Randomized
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 <!---LeetCode Topics End-->
