@@ -16,8 +16,10 @@ public:
 
 		int count = 0;
 		for (auto& [key, value] : firstSums) {
-			if (secondSums.contains(-key))
-				count += value * secondSums[-key];
+			auto it = secondSums.find(-key);
+
+			if (it != secondSums.end())
+				count += value * it->second;
 		}
 
 		return count;
