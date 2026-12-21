@@ -78,6 +78,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0322-coin-change](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0454-4sum-ii](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0454-4sum-ii/) | Medium |
 | [0494-target-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0494-target-sum/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 ## Breadth-First Search
@@ -143,6 +144,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0454-4sum-ii](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0454-4sum-ii/) | Medium |
 | [0771-jewels-and-stones](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
 ## String
 | Problem Name | Difficulty |
