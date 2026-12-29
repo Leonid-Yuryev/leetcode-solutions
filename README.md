@@ -83,6 +83,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0560-subarray-sum-equals-k](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0811-subdomain-visit-count](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0811-subdomain-visit-count/) | Medium |
+| [0954-array-of-doubled-pairs](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0954-array-of-doubled-pairs/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -150,6 +151,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0560-subarray-sum-equals-k](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0771-jewels-and-stones](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [0811-subdomain-visit-count](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0811-subdomain-visit-count/) | Medium |
+| [0954-array-of-doubled-pairs](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0954-array-of-doubled-pairs/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -189,6 +191,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0954-array-of-doubled-pairs](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0954-array-of-doubled-pairs/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -248,4 +251,8 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0954-array-of-doubled-pairs](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0954-array-of-doubled-pairs/) | Medium |
 <!---LeetCode Topics End-->
