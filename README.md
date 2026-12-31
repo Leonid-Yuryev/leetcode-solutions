@@ -82,6 +82,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0494-target-sum](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0494-target-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0695-max-area-of-island](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0811-subdomain-visit-count](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0811-subdomain-visit-count/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0954-array-of-doubled-pairs/) | Medium |
@@ -151,6 +152,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0454-4sum-ii](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0454-4sum-ii/) | Medium |
 | [0525-contiguous-array](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0771-jewels-and-stones](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [0811-subdomain-visit-count](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0811-subdomain-visit-count/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0954-array-of-doubled-pairs/) | Medium |
@@ -161,6 +163,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0187-repeated-dna-sequences](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0771-jewels-and-stones](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [0811-subdomain-visit-count](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0811-subdomain-visit-count/) | Medium |
 ## Trie
@@ -168,6 +171,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | ------- | ------- |
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -193,19 +197,23 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0954-array-of-doubled-pairs/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0811-subdomain-visit-count](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0811-subdomain-visit-count/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
