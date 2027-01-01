@@ -148,6 +148,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0187-repeated-dna-sequences](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0454-4sum-ii](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0454-4sum-ii/) | Medium |
 | [0525-contiguous-array](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0525-contiguous-array/) | Medium |
@@ -162,6 +163,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | [0139-word-break](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0771-jewels-and-stones](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
@@ -233,6 +235,7 @@ Each problem has its own folder with the solution. Accepted submissions are uplo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Leonid-Yuryev/leetcode-solutions/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
